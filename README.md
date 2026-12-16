@@ -47,4 +47,4 @@ Built **FitUPSLP**, a gym reservation and access control platform: a Java 21/Spr
 ## 📫 Contact
 
 - ✉️ yael.quintanilla.rmz.wa@outlook.com
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile)
+- 💼 [LinkedIn](https://www.linkedin.com/in/yael-quintanilla-ramirez/)
